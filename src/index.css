@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+:root {
+   /* Primary */
+  --pink-400: hsl(0, 36%, 70%);
+  --red-500: hsl(0, 93%, 68%);
+  --pink-400-lg: hsla(0, 36%, 70%, 0.555);
+  /* Gradients */
+  --linear-1: hsl(0, 0%, 100%);
+  --linear-2: hsl(0, 100%, 98%);
+  --linear-3: hsl(0, 80%, 86%);
+  --linear-4: hsl(0, 74%, 74%);
+
+  /* Neutral */
+  --gray-900: hsl(0, 6%, 24%);
+  --gray-200: hsl(0, 0%, 98%);
+
+  /* Typography */
+  --font-size: 1rem;
+  --font-primary: "Josefin Sans", sans-serif;
+  --font-weight300: 300;
+  --font-weight400: 400;
+  --font-weight600: 600;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  width: 100vw;
+  max-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  inset: 0;
+}
